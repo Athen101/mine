@@ -1,0 +1,45 @@
+.country{
+  padding: 10px;
+  border-radius: 10px;
+  background-color: blueviolet;
+  border: 1px solid blue;
+  text-align: center;
+}
+
+.heading{
+  font-size: 30px;
+  color: blanchedalmond;
+  text-align: center;
+}
+
+.land2{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.land2{
+  padding: 20px;
+  border: 1px solid black;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.land2:hover{
+  transform: 
+  scale(1.05);
+}
+
+.news{
+  border: 1px solid blue;
+  padding: 20px;
+  margin: 10px;
+  width: 400px;
+}
+
+.feed{
+   border: 1px solid blue;
+  padding: 20px;
+  margin: 10px;
+  width: 400px;
+}

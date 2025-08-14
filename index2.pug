@@ -1,0 +1,16 @@
+html
+  head
+    title #{recipe.name} recipe
+    link(rel='stylesheet', href='/style.css')
+  body
+    .recipe
+      h1 #{recipe.name}
+      img(src=recipe.images, alt='Recipe Image')
+      h3 Ingredients
+      ul
+        each item in recipe.ingredients
+          li= item
+      h3 Steps
+      ol
+        each step in recipe.steps
+          li= step
